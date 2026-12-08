@@ -1,0 +1,6 @@
+2026-11-20T10:30:00Z ERROR payment-service Payment gateway timeout
+2026-11-20T10:30:05Z ERROR payment-service Connection refused
+2026-11-20T10:30:10Z WARN payment-service Retrying payment request
+2026-11-20T10:31:00Z INFO auth-service User logged in
+2026-11-20T10:32:00Z CRITICAL payment-service Database connection lost
+invalid log line
