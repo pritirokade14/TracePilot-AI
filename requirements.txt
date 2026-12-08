@@ -18,3 +18,5 @@ ruff
 pwdlib[argon2]==0.4.2
 PyJWT==2.15.1
 python-multipart==0.0.34
+# AI agent orchestration
+langgraph==1.2.25
